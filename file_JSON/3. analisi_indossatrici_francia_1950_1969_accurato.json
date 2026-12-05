@@ -1,0 +1,662 @@
+[
+  {
+    "datazione": "1957",
+    "posizione_sociale_ruolo": "Moda e Giornalismo",
+    "occasione_uso": "Sfilata / Archivio di Maison"
+  },
+  {
+    "datazione": "1957",
+    "posizione_sociale_ruolo": "Aristocrazia e Nobiltà",
+    "occasione_uso": "Cena formale, Party e Stagioni mondane"
+  },
+  {
+    "datazione": "1953",
+    "posizione_sociale_ruolo": "Alta borghesia e Socialite",
+    "occasione_uso": "Ballo e Serata di gala"
+  },
+  {
+    "datazione": "1955",
+    "posizione_sociale_ruolo": "Cinema, Teatro e Spettacolo",
+    "occasione_uso": "Teatro, Opera e Prime"
+  },
+  {
+    "datazione": "1969",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1951",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Ballo e Serata di gala"
+  },
+  {
+    "datazione": "1949 - 1950",
+    "posizione_sociale_ruolo": "Aristocrazia e Nobiltà",
+    "occasione_uso": "Ballo e Serata di gala"
+  },
+  {
+    "datazione": "1956",
+    "posizione_sociale_ruolo": "Alta borghesia e Socialite",
+    "occasione_uso": "Cena formale, Party e Stagioni mondane"
+  },
+  {
+    "datazione": "1969",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1956",
+    "posizione_sociale_ruolo": "Alta borghesia e Socialite",
+    "occasione_uso": "Ballo e Serata di gala"
+  },
+  {
+    "datazione": "1960",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1968",
+    "posizione_sociale_ruolo": "Aristocrazia e Nobiltà",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1956",
+    "posizione_sociale_ruolo": "Aristocrazia e Nobiltà",
+    "occasione_uso": "Ballo e Serata di gala"
+  },
+  {
+    "datazione": "1962",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1957",
+    "posizione_sociale_ruolo": "Diplomazia e Politica",
+    "occasione_uso": "Ricevimento ufficiale / Corte"
+  },
+  {
+    "datazione": "1960 - 1969",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1969",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1964",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1950 - 1959",
+    "posizione_sociale_ruolo": "Alta borghesia e Socialite",
+    "occasione_uso": "Ballo e Serata di gala"
+  },
+  {
+    "datazione": "1952",
+    "posizione_sociale_ruolo": "Aristocrazia e Nobiltà",
+    "occasione_uso": "Ricevimento ufficiale / Corte"
+  },
+  {
+    "datazione": "1962",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Cena formale, Party e Stagioni mondane"
+  },
+  {
+    "datazione": "1960",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1960 - 1969",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1952",
+    "posizione_sociale_ruolo": "Alta borghesia e Socialite",
+    "occasione_uso": "Ballo e Serata di gala"
+  },
+  {
+    "datazione": "1962",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1960",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1957",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Ballo e Serata di gala"
+  },
+  {
+    "datazione": "1963",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1953",
+    "posizione_sociale_ruolo": "Aristocrazia e Nobiltà",
+    "occasione_uso": "Ricevimento ufficiale / Corte"
+  },
+  {
+    "datazione": "1958",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1966",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Sfilata / Archivio di Maison"
+  },
+  {
+    "datazione": "1965 - 1966",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1962",
+    "posizione_sociale_ruolo": "Alta borghesia e Socialite",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1955",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1965",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1954",
+    "posizione_sociale_ruolo": "Aristocrazia e Nobiltà",
+    "occasione_uso": "Ballo e Serata di gala"
+  },
+  {
+    "datazione": "1954",
+    "posizione_sociale_ruolo": "Alta borghesia e Socialite",
+    "occasione_uso": "Ballo e Serata di gala"
+  },
+  {
+    "datazione": "1955",
+    "posizione_sociale_ruolo": "Alta borghesia e Socialite",
+    "occasione_uso": "Cena formale, Party e Stagioni mondane"
+  },
+  {
+    "datazione": "1951",
+    "posizione_sociale_ruolo": "Aristocrazia e Nobiltà",
+    "occasione_uso": "Ballo e Serata di gala"
+  },
+  {
+    "datazione": "1957",
+    "posizione_sociale_ruolo": "Aristocrazia e Nobiltà",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1969 - 1970",
+    "posizione_sociale_ruolo": "Moda e Giornalismo",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1950 - 1959",
+    "posizione_sociale_ruolo": "Alta borghesia e Socialite",
+    "occasione_uso": "Cena formale, Party e Stagioni mondane"
+  },
+  {
+    "datazione": "1954",
+    "posizione_sociale_ruolo": "Alta borghesia e Socialite",
+    "occasione_uso": "Cena formale, Party e Stagioni mondane"
+  },
+  {
+    "datazione": "1964",
+    "posizione_sociale_ruolo": "Aristocrazia e Nobiltà",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1959",
+    "posizione_sociale_ruolo": "Alta borghesia e Socialite",
+    "occasione_uso": "Cena formale, Party e Stagioni mondane"
+  },
+  {
+    "datazione": "1965",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1966",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1959",
+    "posizione_sociale_ruolo": "Aristocrazia e Nobiltà",
+    "occasione_uso": "Ballo e Serata di gala"
+  },
+  {
+    "datazione": "1969",
+    "posizione_sociale_ruolo": "Alta borghesia e Socialite",
+    "occasione_uso": "Cena formale, Party e Stagioni mondane"
+  },
+  {
+    "datazione": "1955 - 1960",
+    "posizione_sociale_ruolo": "Alta borghesia e Socialite",
+    "occasione_uso": "Ballo e Serata di gala"
+  },
+  {
+    "datazione": "1956",
+    "posizione_sociale_ruolo": "Aristocrazia e Nobiltà",
+    "occasione_uso": "Ballo e Serata di gala"
+  },
+  {
+    "datazione": "1962",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1966",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1958 - 1961",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1954",
+    "posizione_sociale_ruolo": "Cinema, Teatro e Spettacolo",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1951",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1952",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Cena formale, Party e Stagioni mondane"
+  },
+  {
+    "datazione": "1968",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Cena formale, Party e Stagioni mondane"
+  },
+  {
+    "datazione": "1955",
+    "posizione_sociale_ruolo": "Alta borghesia e Socialite",
+    "occasione_uso": "Cena formale, Party e Stagioni mondane"
+  },
+  {
+    "datazione": "1959",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Ballo e Serata di gala"
+  },
+  {
+    "datazione": "1950",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Ballo e Serata di gala"
+  },
+  {
+    "datazione": "1960",
+    "posizione_sociale_ruolo": "Alta borghesia e Socialite",
+    "occasione_uso": "Cena formale, Party e Stagioni mondane"
+  },
+  {
+    "datazione": "1953",
+    "posizione_sociale_ruolo": "Aristocrazia e Nobiltà",
+    "occasione_uso": "Ballo e Serata di gala"
+  },
+  {
+    "datazione": "1966 - 1967",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Cena formale, Party e Stagioni mondane"
+  },
+  {
+    "datazione": "1968",
+    "posizione_sociale_ruolo": "Cinema, Teatro e Spettacolo",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1967",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1957",
+    "posizione_sociale_ruolo": "Diplomazia e Politica",
+    "occasione_uso": "Ricevimento ufficiale / Corte"
+  },
+  {
+    "datazione": "1964",
+    "posizione_sociale_ruolo": "Alta borghesia e Socialite",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1965",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1969",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Sfilata / Archivio di Maison"
+  },
+  {
+    "datazione": "1952",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1950 - 1952",
+    "posizione_sociale_ruolo": "Aristocrazia e Nobiltà",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1960",
+    "posizione_sociale_ruolo": "Diplomazia e Politica",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1961",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1967",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1952",
+    "posizione_sociale_ruolo": "Cinema, Teatro e Spettacolo",
+    "occasione_uso": "Teatro, Opera e Prime"
+  },
+  {
+    "datazione": "1957",
+    "posizione_sociale_ruolo": "Alta borghesia e Socialite",
+    "occasione_uso": "Cena formale, Party e Stagioni mondane"
+  },
+  {
+    "datazione": "1954 - 1955",
+    "posizione_sociale_ruolo": "Aristocrazia e Nobiltà",
+    "occasione_uso": "Cerimonia e Matrimonio"
+  },
+  {
+    "datazione": "1950",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1957",
+    "posizione_sociale_ruolo": "Diplomazia e Politica",
+    "occasione_uso": "Ricevimento ufficiale / Corte"
+  },
+  {
+    "datazione": "1968",
+    "posizione_sociale_ruolo": "Aristocrazia e Nobiltà",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1953",
+    "posizione_sociale_ruolo": "Alta borghesia e Socialite",
+    "occasione_uso": "Ballo e Serata di gala"
+  },
+  {
+    "datazione": "1967",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1965",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1958",
+    "posizione_sociale_ruolo": "Alta borghesia e Socialite",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1968",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Ballo e Serata di gala"
+  },
+  {
+    "datazione": "1956",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1968",
+    "posizione_sociale_ruolo": "Alta borghesia e Socialite",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1968",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1953",
+    "posizione_sociale_ruolo": "Aristocrazia e Nobiltà",
+    "occasione_uso": "Ricevimento ufficiale / Corte"
+  },
+  {
+    "datazione": "1969",
+    "posizione_sociale_ruolo": "Aristocrazia e Nobiltà",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1960",
+    "posizione_sociale_ruolo": "Diplomazia e Politica",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1957",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1960 - 1962",
+    "posizione_sociale_ruolo": "Aristocrazia e Nobiltà",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1962",
+    "posizione_sociale_ruolo": "Alta borghesia e Socialite",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1962",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1955",
+    "posizione_sociale_ruolo": "Aristocrazia e Nobiltà",
+    "occasione_uso": "Ballo e Serata di gala"
+  },
+  {
+    "datazione": "1956",
+    "posizione_sociale_ruolo": "Diplomazia e Politica",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1950",
+    "posizione_sociale_ruolo": "Aristocrazia e Nobiltà",
+    "occasione_uso": "Cena formale, Party e Stagioni mondane"
+  },
+  {
+    "datazione": "1960 - 1961",
+    "posizione_sociale_ruolo": "Alta borghesia e Socialite",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1965",
+    "posizione_sociale_ruolo": "Aristocrazia e Nobiltà",
+    "occasione_uso": "Cena formale, Party e Stagioni mondane"
+  },
+  {
+    "datazione": "1950",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1956 - 1957",
+    "posizione_sociale_ruolo": "Diplomazia e Politica",
+    "occasione_uso": "Cena formale, Party e Stagioni mondane"
+  },
+  {
+    "datazione": "1964",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1965",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1955",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1969 - 1970",
+    "posizione_sociale_ruolo": "Moda e Giornalismo",
+    "occasione_uso": "Ballo e Serata di gala"
+  },
+  {
+    "datazione": "1957",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1964",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Ballo e Serata di gala"
+  },
+  {
+    "datazione": "1968",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1964",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1956",
+    "posizione_sociale_ruolo": "Alta borghesia e Socialite",
+    "occasione_uso": "Ballo e Serata di gala"
+  },
+  {
+    "datazione": "1967 - 1968",
+    "posizione_sociale_ruolo": "Alta borghesia e Socialite",
+    "occasione_uso": "Ballo e Serata di gala"
+  },
+  {
+    "datazione": "1966",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Ballo e Serata di gala"
+  },
+  {
+    "datazione": "1962",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Ballo e Serata di gala"
+  },
+  {
+    "datazione": "1967",
+    "posizione_sociale_ruolo": "Aristocrazia e Nobiltà",
+    "occasione_uso": "Cena formale, Party e Stagioni mondane"
+  },
+  {
+    "datazione": "1967 - 1968",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Ballo e Serata di gala"
+  },
+  {
+    "datazione": "1963",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Cena formale, Party e Stagioni mondane"
+  },
+  {
+    "datazione": "1959",
+    "posizione_sociale_ruolo": "Diplomazia e Politica",
+    "occasione_uso": "Ballo e Serata di gala"
+  },
+  {
+    "datazione": "1965",
+    "posizione_sociale_ruolo": "Alta borghesia e Socialite",
+    "occasione_uso": "Ricevimento ufficiale / Corte"
+  },
+  {
+    "datazione": "1954 - 1955",
+    "posizione_sociale_ruolo": "Aristocrazia e Nobiltà",
+    "occasione_uso": "Ricevimento ufficiale / Corte"
+  },
+  {
+    "datazione": "1960 - 1969",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1965",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1958",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1960",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1949 - 1950",
+    "posizione_sociale_ruolo": "Cinema, Teatro e Spettacolo",
+    "occasione_uso": "Teatro, Opera e Prime"
+  },
+  {
+    "datazione": "1968",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1967",
+    "posizione_sociale_ruolo": "Diplomazia e Politica",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1963 - 1967",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1966",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1956",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Non specificata"
+  },
+  {
+    "datazione": "1950",
+    "posizione_sociale_ruolo": "Non specificato",
+    "occasione_uso": "Ballo e Serata di gala"
+  }
+]
