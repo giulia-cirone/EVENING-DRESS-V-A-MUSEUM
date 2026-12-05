@@ -1,0 +1,60 @@
+RIEPILOGO DATI DEL GRAFICO
+===========================================================================
+CAMPIONE TOTALE: 132 abiti da sera francesi (Anni '50: N=61; Anni '60: N=71).
+
+1. POSIZIONE SOCIALE, RUOLO O PROFESSIONE (casi documentati: '50 = 43/61 | '60 = 23/71):
+   - Alta borghesia e Socialite: Anni '50 = 15 (34.9%) | Anni '60 = 10 (43.5%)
+   - Aristocrazia e Nobiltà: Anni '50 = 17 (39.5%) | Anni '60 = 7 (30.4%)
+   - Diplomazia e Politica: Anni '50 = 6 (14.0%) | Anni '60 = 3 (13.0%)
+   - Cinema, Teatro e Spettacolo: Anni '50 = 4 (9.3%) | Anni '60 = 1 (4.3%)
+   - Moda e Giornalismo: Anni '50 = 1 (2.3%) | Anni '60 = 2 (8.7%)
+
+2. OCCASIONI D'USO PIÙ FREQUENTI (casi documentati: '50 = 44/61 | '60 = 19/71):
+   - Ballo e Serata di gala: Anni '50 = 21 (47.7%) | Anni '60 = 8 (42.1%)
+   - Cena formale, Party e Stagioni mondane: Anni '50 = 11 (25.0%) | Anni '60 = 8 (42.1%)
+   - Ricevimento ufficiale / Corte: Anni '50 = 7 (15.9%) | Anni '60 = 1 (5.3%)
+   - Teatro, Opera e Prime: Anni '50 = 3 (6.8%) | Anni '60 = 0 (0.0%)
+   - Sfilata / Archivio di Maison: Anni '50 = 1 (2.3%) | Anni '60 = 2 (10.5%)
+   - Cerimonia e Matrimonio: Anni '50 = 1 (2.3%) | Anni '60 = 0 (0.0%)
+
+COMMENTO CRITICO E STORICO
+===========================================================================
+## 1. Sintesi generale dell’evoluzione (1950-1969)
+
+Il grafico mette a confronto 132 abiti da sera francesi: 61 datati agli anni Cinquanta e 71 agli anni Sessanta. La numerosità dei due gruppi è dunque comparabile, ma la quantità di informazioni biografiche e contestuali disponibili non lo è: per la posizione sociale, il ruolo o la professione sono documentati 43 casi su 61 negli anni Cinquanta e 23 su 71 negli anni Sessanta; per le occasioni d’uso, rispettivamente 44 su 61 e 19 su 71.
+
+Ne emerge uno spostamento, leggibile con cautela, da un universo in cui le fonti permettono di associare con relativa frequenza gli abiti a profili sociali e occasioni cerimoniali verso un quadro più frammentario. Nei casi documentati degli anni Cinquanta spiccano l’aristocrazia e la nobiltà, i balli e le serate di gala, oltre ai ricevimenti ufficiali e di corte. Negli anni Sessanta la categoria più rappresentata sul piano sociale diventa l’alta borghesia e il mondo delle socialite; sul piano delle occasioni, cene formali, party e stagioni mondane raggiungono il ballo e la serata di gala. Aumentano inoltre, in termini relativi, i riferimenti a moda, giornalismo e attività di maison, mentre si riducono quelli legati a corte, teatro e spettacolo.
+
+Queste tendenze descrivono la composizione dei **casi documentati**, non necessariamente l’intera popolazione degli abiti del periodo. La minore copertura informativa degli anni Sessanta limita quindi il confronto diretto e invita a distinguere fra trasformazione storica e mutamento nella disponibilità delle fonti.
+
+## 2. Analisi del profilo sociale (pannello sinistro)
+
+I dati relativi a posizione sociale, ruolo o professione si riferiscono a 43 abiti degli anni Cinquanta e a 23 degli anni Sessanta. Le percentuali sono calcolate sul numero di casi documentati di ciascun decennio.
+
+- **Alta borghesia e socialite.** La categoria passa da 15 casi su 43 negli anni Cinquanta (34,9%) a 10 su 23 negli anni Sessanta (43,5%). I casi assoluti diminuiscono, ma cresce il loro peso relativo: fra i profili documentati, questa voce diventa la più rappresentata nel secondo decennio.
+
+- **Aristocrazia e nobiltà.** Negli anni Cinquanta è la categoria prevalente, con 17 casi (39,5%); negli anni Sessanta scende a 7 casi (30,4%). La diminuzione riguarda sia il numero di occorrenze sia la quota sul totale documentato. Il dato segnala una minore centralità relativa dei profili aristocratici nel campione degli anni Sessanta, senza consentire da solo di concludere che il fenomeno fosse altrettanto netto nella produzione o nell’uso complessivi degli abiti.
+
+- **Diplomazia e politica.** Si passa da 6 casi (14,0%) a 3 (13,0%). La frequenza assoluta si dimezza, mentre la percentuale rimane relativamente vicina: questa categoria conserva dunque un’incidenza simile all’interno dei rispettivi insiemi documentati.
+
+- **Cinema, teatro e spettacolo.** I casi diminuiscono da 4 (9,3%) a 1 (4,3%). Si riducono quindi tanto la presenza numerica quanto il peso percentuale dei profili collegati allo spettacolo.
+
+- **Moda e giornalismo.** La voce passa da 1 caso (2,3%) negli anni Cinquanta a 2 (8,7%) negli anni Sessanta. L’aumento è modesto in termini assoluti, ma più evidente in proporzione ai casi documentati; indica una maggiore visibilità relativa di figure legate alla moda e all’informazione nel secondo decennio.
+
+Nel complesso, il profilo documentato si sposta da una prevalenza aristocratica negli anni Cinquanta a una maggiore incidenza dell’alta borghesia e delle socialite negli anni Sessanta. Diplomazia e politica mantengono un peso percentuale simile, mentre diminuiscono i riferimenti allo spettacolo e cresce la quota relativa di moda e giornalismo.
+
+## 3. Analisi delle occasioni d’uso (pannello destro)
+
+Le occasioni sono documentate per 44 abiti degli anni Cinquanta e per 19 degli anni Sessanta. Anche in questo caso, i valori percentuali hanno come denominatore i soli casi documentati.
+
+- **Ballo e serata di gala.** La categoria conta 21 casi negli anni Cinquanta (47,7%) e 8 negli anni Sessanta (42,1%). Rimane la voce più numerosa degli anni Cinquanta e, nel decennio successivo, condivide il primo posto con cene formali, party e stagioni mondane. Il calo percentuale è contenuto rispetto a quello di altre occasioni cerimoniali.
+
+- **Cena formale, party e stagioni mondane.** Si passa da 11 casi (25,0%) a 8 (42,1%). Il numero assoluto diminuisce, ma la quota cresce sensibilmente. Negli anni Sessanta questa voce raggiunge quindi, a pari percentuale, balli e serate di gala, suggerendo una maggiore rilevanza relativa di contesti mondani meno strettamente definiti dal cerimoniale di gala.
+
+- **Ricevimento ufficiale o di corte.** La categoria scende da 7 casi (15,9%) a 1 (5,3%). La diminuzione è netta sia nel numero sia nella percentuale, e indica una minore presenza relativa delle occasioni ufficiali e di corte nei casi descritti per gli anni Sessanta.
+
+- **Teatro, opera e prime.** Dai 3 casi degli anni Cinquanta (6,8%) si passa a nessun caso negli anni Sessanta (0,0%). Nel campione documentato questa tipologia non compare nel secondo decennio.
+
+- **Sfilata o archivio di maison.** La voce aumenta da 1 caso (2,3%) a 2 (10,5%). Pur restando limitata nei numeri assoluti, acquista maggiore peso proporzionale negli anni Sessanta. Si tratta inoltre di una categoria distinta dalle occasioni d’uso mondane: segnala contesti di presentazione o conservazione dell’abito, non necessariamente il suo impiego da parte di una cliente.
+
+- **Cerimonia e matrimonio.** Si registra 1 caso negli anni Cinquanta (2,3%) e nessuno negli anni Sessanta (0,0%). Come per teatro, opera e prime, l’assenza nel secondo gruppo riguarda i casi
